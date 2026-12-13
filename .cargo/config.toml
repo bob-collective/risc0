@@ -4,4 +4,5 @@ xfast = "run --package xtask --"
 xtask = "run --package xtask --release --"
 
 [build]
+rustc-wrapper = ".cargo/w.sh"
 rustflags = ["-Dclippy::all", "-Dwarnings"]
